@@ -1,0 +1,65 @@
+/* Basic page styling */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f0f0f0;
+  margin: 0;
+  padding: 2rem;
+}
+
+h1, h2 {
+  color: #333;
+}
+
+/* ===== Part 1: CSS Animations ===== */
+
+/* Button hover effect using transition */
+.animated-btn {
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  background-color: #3498db;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.animated-btn:hover {
+  transform: scale(1.1);
+  background-color: #2980b9;
+}
+
+/* Box with continuous animation using keyframes */
+.box {
+  width: 100px;
+  height: 100px;
+  margin: 2rem auto;
+  background-color: #e74c3c;
+  border-radius: 10px;
+  animation: float 3s ease-in-out infinite alternate;
+}
+
+/* Keyframe animation */
+@keyframes float {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-20px); }
+}
+
+/* ===== Part 3: JavaScript triggered animation ===== */
+#jsBox {
+  background-color: #2ecc71;
+}
+
+/* Class to trigger JS animation */
+.animate {
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  50% { transform: translateX(10px); }
+  75% { transform: translateX(-10px); }
+  100% { transform: translateX(0); }
+}
